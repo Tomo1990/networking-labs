@@ -1,0 +1,32 @@
+# ---- Secrets: never commit these ----
+.env
+*.env
+.aws/
+credentials
+*credentials*
+*.pem
+*.key
+*.ppk
+id_rsa*
+*secret*
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+
+# ---- macOS ----
+.DS_Store
+._*
+
+# ---- Python ----
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ---- Editors ----
+.vscode/
+.idea/
+
+# ---- Packet Tracer temp/backup files ----
+*.pkt.bak
+*.pka.bak
